@@ -4,9 +4,9 @@
 
 🇬🇧 English · [🇫🇷 Version française](#-version-française)
 
-**Context** — Chamk Consulting, 2026 — Product Owner
+**Context** — 2026 — Product Owner
 
-Product ownership of an e-learning platform with live classes, quizzes and role-based dashboards, from scoping to client demos.
+Product ownership of an e-learning platform with live classes, from scoping to client demos.
 
 > **Confidentiality note** — this project was carried out for a company. The source code, data and internal screenshots belong to the company and are not published. This repository documents the problem, the architecture, my contribution and the results.
 
@@ -42,9 +42,9 @@ Turning client needs into a scoped, prioritised and testable product, positioned
 
 ### Plateforme e-learning (Product Owner)
 
-**Contexte** — Chamk Consulting, 2026 — Product Owner
+**Contexte** —  2026 — Product Owner
 
-Product Owner d'une plateforme e-learning avec classes en direct, quiz et tableaux de bord par rôle, du cadrage aux démonstrations client.
+Product Owner d'une plateforme e-learning avec classes en direct, du cadrage aux démonstrations client.
 
 > **Confidentialité** — projet réalisé en entreprise. Le code source, les données et les captures internes appartiennent à l'entreprise et ne sont pas publiés. Ce dépôt présente le problème, l'architecture, ma contribution et les résultats.
 
