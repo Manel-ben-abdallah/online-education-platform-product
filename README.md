@@ -1,4 +1,4 @@
-# E-learning platform (Product Owner)
+# Online education platform (Product Owner)
 
 ![Product ownership](https://img.shields.io/badge/-Product_ownership-3b5bdb?style=flat) ![Scope](https://img.shields.io/badge/-Scope-3b5bdb?style=flat) ![Roadmap](https://img.shields.io/badge/-Roadmap-3b5bdb?style=flat) ![User flows & use cases](https://img.shields.io/badge/-User_flows_use_cases-3b5bdb?style=flat) ![Scrum](https://img.shields.io/badge/-Scrum-3b5bdb?style=flat) ![User stories](https://img.shields.io/badge/-User_stories-3b5bdb?style=flat)
 
@@ -6,12 +6,12 @@
 
 **Context** — Chamk Consulting, 2026 — Product Owner
 
-Product ownership of an e-learning platform with live classes, quizzes and role-based dashboards, from scoping to client demos.
+Product ownership of an online education platform with live classes, quizzes and role-based dashboards, from scoping to client demos.
 
 > **Confidentiality note** — this project was carried out for a company. The source code, data and internal screenshots belong to the company and are not published. This repository documents the problem, the architecture, my contribution and the results.
 
 ### Problem
-Turning client needs into a scoped, prioritised and testable product, positioned against existing e-learning tools.
+Turning client needs into a scoped, prioritised and testable product, positioned against existing online education tools.
 
 ### Architecture
 ![architecture](docs/architecture.svg?v=ad9edc42)
@@ -24,7 +24,7 @@ Turning client needs into a scoped, prioritised and testable product, positioned
 - Product roadmap, user stories and Scrum backlog prioritisation
 - Turning the backlog into clear, prioritised to-do lists for the development team, and working hand in hand with developers so that every feature is understood, built and validated
 - Technical research to support solution choices
-- Competitive analysis of existing e-learning platforms
+- Competitive analysis of existing online education platforms
 - Mock-ups and client demos
 - Test strategy and defect follow-up
 
@@ -40,16 +40,16 @@ Turning client needs into a scoped, prioritised and testable product, positioned
 
 ## 🇫🇷 Version française
 
-### Plateforme e-learning (Product Owner)
+### Plateforme d'éducation en ligne (Product Owner)
 
 **Contexte** — Chamk Consulting, 2026 — Product Owner
 
-Product Owner d'une plateforme e-learning avec classes en direct, quiz et tableaux de bord par rôle, du cadrage aux démonstrations client.
+Product Owner d'une plateforme d'éducation en ligne avec classes en direct, quiz et tableaux de bord par rôle, du cadrage aux démonstrations client.
 
 > **Confidentialité** — projet réalisé en entreprise. Le code source, les données et les captures internes appartiennent à l'entreprise et ne sont pas publiés. Ce dépôt présente le problème, l'architecture, ma contribution et les résultats.
 
 ### Problème
-Transformer les besoins du client en un produit cadré, priorisé et testable, positionné face aux outils e-learning existants.
+Transformer les besoins du client en un produit cadré, priorisé et testable, positionné face aux outils d'éducation en ligne existants.
 
 ### Architecture
 ![architecture](docs/architecture.svg?v=ad9edc42)
@@ -62,7 +62,7 @@ Transformer les besoins du client en un produit cadré, priorisé et testable, p
 - Roadmap produit, user stories et priorisation du backlog Scrum
 - Traduction du backlog en to-do lists claires et priorisées pour l'équipe de développement, et travail main dans la main avec les développeurs pour que chaque fonctionnalité soit comprise, réalisée et validée
 - Recherche technique pour appuyer les choix de solutions
-- Analyse des plateformes e-learning concurrentes
+- Analyse des plateformes d'éducation en ligne concurrentes
 - Maquettes et démonstrations client
 - Stratégie de test et suivi des anomalies
 
