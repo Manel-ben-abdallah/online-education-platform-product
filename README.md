@@ -4,7 +4,7 @@
 
 🇬🇧 English · [🇫🇷 Version française](#-version-française)
 
-**Context** — Chamk Consulting, 2026 — Product Owner
+**Context** — Company project, 2026 — Product Owner
 
 Product ownership of an online education platform with live classes, quizzes and role-based dashboards, from scoping to client demos.
 
@@ -42,7 +42,7 @@ Turning client needs into a scoped, prioritised and testable product, positioned
 
 ### Plateforme d'éducation en ligne (Product Owner)
 
-**Contexte** — Chamk Consulting, 2026 — Product Owner
+**Contexte** — Projet d'entreprise, 2026 — Product Owner
 
 Product Owner d'une plateforme d'éducation en ligne avec classes en direct, quiz et tableaux de bord par rôle, du cadrage aux démonstrations client.
 
